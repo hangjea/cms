@@ -122,15 +122,9 @@ java -jar target/cms-api-0.0.1-SNAPSHOT.jar
 
 서버 기동 후 접속: `http://localhost:8080`
 
-### H2 Console
-
-`http://localhost:8080/h2-console`
-
-- JDBC URL: `jdbc:h2:mem:cmsdb`
-- Username: `sa`
-- Password: (없음)
-
----
+주소                                     용도
+http://localhost:8080/swagger-ui.htmlAPI 테스트 (로그인, CRUD 전부 가능)
+http://localhost:8080/v3/api-docsOpenAPI 스펙 확인
 
 ## 👥 초기 테스트 계정
 
